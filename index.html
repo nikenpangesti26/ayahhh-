@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- =========================================
+         META
+    ========================================== -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RAJ</title>
+
+    <!-- =========================================
+         GOOGLE FONT
+    ========================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- =========================================
+         CSS
+    ========================================== -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- =========================================
+     SCREEN 1 — LOADING
+========================================= -->
+
+<section
+    id="loadingScreen"
+    class="loading-screen">
+
+    <div class="loading-container">
+
+        <div class="loading-bar">
+
+            <div class="loading-progress"></div>
+
+            <img
+                src="assets/images/plane.png"
+                alt="Plane"
+                class="plane">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================
+     SCREEN 2 — PASSCODE
+========================================= -->
+
+<section
+    id="passcodeScreen"
+    class="passcode-screen">
+
+    <div class="passcode-container">
+
+        <h1 class="pass-title">
+            Enter Passcode
+        </h1>
+
+        <p
+            id="passSubtitle"
+            class="pass-subtitle">
+
+            A little surprise
+            <br>
+            is waiting for you ♡
+
+        </p>
+
+        <!-- Dots -->
+
+        <div class="dots">
+
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+
+        </div>
+
+        <!-- Keypad -->
+
+        <div class="keypad">
+
+            <button class="key" data-number="1">1</button>
+            <button class="key" data-number="2">2</button>
+            <button class="key" data-number="3">3</button>
+
+            <button class="key" data-number="4">4</button>
+            <button class="key" data-number="5">5</button>
+            <button class="key" data-number="6">6</button>
+
+            <button class="key" data-number="7">7</button>
+            <button class="key" data-number="8">8</button>
+            <button class="key" data-number="9">9</button>
+
+            <div></div>
+
+            <button class="key" data-number="0">0</button>
+
+            <button class="delete">
+                ⌫
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================
+     SCREEN 3 — WELCOME
+========================================= -->
+
+<section
+    id="welcomeScreen"
+    class="welcome-screen">
+
+    <div class="welcome-content">
+
+        <h1 class="welcome-title">
+            HAWOOOO
+        </h1>
+
+        <h2 class="welcome-name">
+            Rahmat Agung Julians
+        </h2>
+
+    </div>
+
+</section>
+
+<!-- =========================================
+     SCREEN 4 — INTRO
+========================================= -->
+
+<section
+    id="introScreen"
+    class="intro-screen">
+
+    <div class="intro-container">
+
+        <img
+            src="assets/images/screen 4.png"
+            alt="Intro"
+            class="intro-image">
+
+        <p class="intro-subtitle">
+            Guess what's waiting...
+        </p>
+
+        <h1 class="intro-title">
+            Look How Far You've Come ✨
+        </h1>
+
+        <button
+            id="nextBtn"
+            class="intro-btn">
+
+            Buka tayanggg 💖
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- =========================================
+     SCREEN 5 — HEART UNLOCK
+========================================= -->
+
+<section
+    id="heartScreen"
+    class="heart-screen">
+
+    <button
+        id="heartBtn"
+        class="heart-btn">
+
+        💖
+
+    </button>
+
+</section>
+
+<!-- Flash Effect -->
+
+<div id="flash"></div>
+
+<!-- =========================================
+     SCREEN 6 — MUSIC PLAYER
+========================================= -->
+
+<section
+    id="musicScreen"
+    class="music-screen">
+
+    <!-- Album Header -->
+
+    <div class="spotify-header">
+
+        <img
+            id="coverImage"
+            src="assets/images/music cover.png"
+            alt="Album Cover"
+            class="album-cover">
+
+        <div class="album-info">
+
+            <span class="album-type">
+                2026 Playlist
+            </span>
+
+            <h1 class="album-title">
+                A Song You Created
+            </h1>
+
+            <p class="album-desc">
+                Congrats bayikk.. xoxoxoxo
+            </p>
+
+            <div class="album-meta">
+
+                <img
+                    src="assets/images/music cover.png"
+                    alt="Artist"
+                    class="artist-avatar">
+
+                <span class="artist-name">
+                    Rahmat Agung Julians
+                </span>
+
+                <span class="dot-separator">•</span>
+
+                <span>
+                    2 songs · 6 min
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Playlist -->
+
+    <div class="playlist-card">
+
+        <!-- Song 1 -->
+
+        <div
+            class="song active-song"
+            data-index="0">
+
+            <div class="song-number">
+
+                <button class="song-play">
+                    ▶
+                </button>
+
+            </div>
+
+            <div class="song-text">
+
+                <h3>Cry For You</h3>
+
+                <p>OMAT</p>
+
+            </div>
+
+            <div class="song-time">
+
+                <span class="current-song-time">
+                    0:00
+                </span>
+
+                /
+
+                <span>
+                    3:21
+                </span>
+
+            </div>
+
+            <div class="song-progress">
+                <div class="song-progress-fill"></div>
+            </div>
+
+        </div>
+
+        <!-- Song 2 -->
+
+        <div
+            class="song"
+            data-index="1">
+
+            <div class="song-number">
+
+                <button class="song-play">
+                    ▶
+                </button>
+
+            </div>
+
+            <div class="song-text">
+
+                <h3>Valhalla</h3>
+
+                <p>OMAT</p>
+
+            </div>
+
+            <div class="song-time">
+
+                <span class="current-song-time">
+                    0:00
+                </span>
+
+                /
+
+                <span>
+                    2:48
+                </span>
+
+            </div>
+
+            <div class="song-progress">
+                <div class="song-progress-fill"></div>
+            </div>
+
+        </div>
+
+        <!-- Continue -->
+
+        <button
+            id="nextMusicBtn"
+            class="continue-btn">
+
+            Continue →
+
+        </button>
+
+    </div>
+
+    <!-- Audio -->
+
+    <audio id="birthdaySong"></audio>
+
+</section>
+
+<!-- =========================================
+     BEAUTIFUL SCREEN
+========================================= -->
+
+<section id="beautifulScreen" class="beautiful-screen">
+
+    <div class="beautiful-content">
+
+        <div class="beautiful-heart">
+            🤍
+        </div>
+
+        <h1 class="beautiful-title">
+            Still as beautiful
+            <br>
+            as ever.
+        </h1>
+
+        <button
+            id="continueBtn"
+            class="continue-btn">
+
+            Open
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     MESSAGE SCREEN
+========================================= -->
+
+<section
+    id="messageScreen"
+    class="message-screen">
+
+    <!-- =====================================
+         VOICE INTRO
+    ====================================== -->
+
+    <div
+        id="voiceOverlay"
+        class="voice-overlay">
+
+        <div class="voice-content">
+
+            <h2 class="voice-title">
+                Nihaoo, Ayah...
+            </h2>
+
+            <p class="voice-text">
+                Before you continue...
+                <br>
+                Let me tell you something first 🤍
+            </p>
+
+            <div class="voice-playing">
+
+                <div class="voice-wave">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <p>
+                    Playing Voice Message...
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- =====================================
+         BACKGROUND
+    ====================================== -->
+
+    <div class="message-background">
+
+        <img
+            src="assets/images/background.jpg"
+            alt="Background">
+
+    </div>
+
+    <div class="message-overlay"></div>
+
+    <!-- =====================================
+         AUDIO
+    ====================================== -->
+
+    <audio
+        id="voiceOver"
+        preload="auto">
+
+        <source
+            src="assets/music/voice-over.mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+    <audio
+        id="messageMusic"
+        preload="auto"
+        loop>
+
+        <source
+            src="assets/music/backsound-voice-over.mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+    <!-- =====================================
+         ENVELOPE
+    ====================================== -->
+
+    <section
+        id="envelopeScreen"
+        class="envelope-screen">
+
+        <div
+            id="envelope"
+            class="envelope">
+
+            <div class="envelope-flap"></div>
+
+            <div class="envelope-body"></div>
+
+            <div class="letter-paper">
+
+                <span class="letter-icon">
+                    🤍
+                </span>
+
+                <h2>
+                    One Last Thing...
+                </h2>
+
+                <p>
+                    Bukaa iaa
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+         LETTER
+    ====================================== -->
+
+    <div
+        id="messageWrapper"
+        class="message-wrapper">
+
+        <div
+            id="letterCard"
+            class="letter-card">
+
+            <span class="letter-mini">
+                My World 🌍
+            </span>
+
+            <h1
+                id="letterTitle"
+                class="letter-title">
+
+                For My Favorite Person
+
+            </h1>
+
+            <div class="letter-body">
+
+            <div class="letter-body">
+
+                <p>
+                    Haii cintaku, duniaku. 🤍
+                </p>
+
+                <p>
+                    Ciee... akhirnya 26 tahun juga ya.
+                </p>
+
+                <p>
+                    Terima kasih ya, karena sudah bertahan sampai detik ini.
+                    Terima kasih untuk semua yang telah ayah lakukan,
+                    untuk dirimu, keluargamu, Athar, aku, dan keluargaku.
+                </p>
+
+                <p>
+                    Buna nggak minta apa-apa.
+                    Doa baik Buna selalu menyertai ayah,
+                    kapan pun dan di mana pun ayah berada.
+                    Semoga langkah ayah selalu dimudahkan,
+                    hatinya selalu dikuatkan,
+                    rezekinya dilapangkan,
+                    dan semua mimpi yang sedang ayah perjuangkan
+                    dapat terwujud.
+                </p>
+
+                <p>
+                    Sekalipun suatu hari nanti satu dunia merendahkan ayah,
+                    Buna akan tetap bangga sama ayah.
+                    Buat Buna,
+                    ayah nggak perlu menjadi sempurna.
+                    Cukup jadi diri ayah,
+                    seorang Rahmat Agung Julians
+                    yang Buna kenal di bulan Desember.
+                </p>
+
+                <p>
+                    Jadilah versi terbaik dari diri ayah.
+                    Bukan karena tuntutan siapa pun,
+                    tapi karena ayah memang pantas mendapatkan hidup
+                    yang lebih baik dan lebih bahagia
+                    dari sebelumnya.
+                </p>
+
+                <p>
+                    Selamat ulang tahun, cintaku.
+                </p>
+
+                <p>
+                    Terima kasih sudah hadir di hidup Buna,
+                    dan terima kasih
+                    karena sudah menjadi rumah
+                    tempat Buna pulang.
+                </p>
+
+                <p>
+                    Sekalipun nantinya memang takdir kita
+                    tidak bersama,
+                    dan ayah sudah menemukan seseorang
+                    yang lebih baik dari diriku,
+                    ayah tidak akan pernah menemukan
+                    <strong>
+                        "Buna"
+                    </strong>
+                    dengan laki-laki mana pun.
+                </p>
+
+                <p>
+                    I love you...
+                    always.
+                </p>
+
+                <p>
+                    Hari ini,
+                    besok,
+                    lusa,
+                    dan selamanya. 🤍
+                </p>
+
+            </div>
+
+
+            <!-- =====================================
+                 LETTER SIGN
+            ====================================== -->
+
+            <div class="letter-sign">
+
+                — Niken ♡
+
+            </div>
+
+
+            <!-- =====================================
+                 OPEN GALLERY BUTTON
+            ====================================== -->
+
+            <div class="message-footer">
+
+                <button
+                    id="openGalleryBtn"
+                    class="continue-message-btn">
+
+                    Our Memories ♡
+
+                </button>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+</section>
+
+<!-- =========================================
+     SCREEN - PHOTO MEMORIES
+========================================= -->
+
+<section
+    id="galleryScreen"
+    class="gallery-screen">
+
+
+    <div class="gallery-header">
+
+        <h1 class="gallery-title">
+            Selamanya dan sampai kapan pun
+        </h1>
+
+    </div>
+
+
+    <div class="photo-grid">
+
+
+        <img 
+            class="photo-item" 
+            src="assets/images/foto-1.png">
+
+        <img 
+            class="photo-item" 
+            src="assets/images/foto-2.png">
+
+        <img 
+            class="photo-item" 
+            src="assets/images/foto-3.png">
+
+
+        <img 
+            class="photo-item" 
+            src="assets/images/foto-4.png">
+
+        <img 
+            class="photo-item" 
+            src="assets/images/foto-5.png">
+
+        <img 
+            class="photo-item" 
+            src="assets/images/foto-6.png">
+
+
+        <img 
+            class="photo-item" 
+            src="assets/images/foto-7.png">
+
+        <img 
+            class="photo-item" 
+            src="assets/images/foto-8.png">
+
+        <img 
+            class="photo-item" 
+            src="assets/images/foto-9.png">
+
+
+        <img 
+            class="photo-item" 
+            src="assets/images/foto-10.png">
+
+        <img 
+            class="photo-item" 
+            src="assets/images/foto-11.png">
+
+        <img 
+            class="photo-item" 
+            src="assets/images/foto-12.png">
+
+
+        <img 
+            class="photo-item" 
+            src="assets/images/foto-13.png">
+
+        <img 
+            class="photo-item" 
+            src="assets/images/foto-14.png">
+
+        <img 
+            class="photo-item" 
+            src="assets/images/foto-15.png">
+
+
+    </div>
+
+
+
+    <!-- NEXT BUTTON -->
+
+    <div class="gallery-footer">
+
+        <button
+            id="nextFinalBtn"
+            class="gallery-next-btn">
+
+            Next Slide ♡
+
+        </button>
+
+    </div>
+
+
+</section>
+
+
+
+
+<!-- =========================================
+     GALLERY MUSIC
+========================================= -->
+
+<audio id="galleryMusic">
+
+    <source
+        src="assets/music/kloase.mp3"
+        type="audio/mpeg">
+
+</audio>
+
+
+
+
+<!-- =========================================
+     FINAL SCREEN
+========================================= -->
+
+<section
+    id="finalScreen"
+    class="final-screen">
+
+
+    <div class="final-content">
+
+
+        <h1 class="final-title">
+
+            HAPPY BIRTHDAY
+
+        </h1>
+
+
+
+        <p class="final-subtitle">
+
+            Tetap bahagia,
+            kapan pun dan di mana pun yaa... 🤍
+
+        </p>
+
+
+
+        <div class="final-message">
+
+
+            <p>
+
+                Semoga hari ini menjadi awal dari banyak hal baik
+                yang akan datang.
+
+                Terima kasih sudah bertahan sejauh ini
+                dan sudah menjadi versi terbaik dari dirimu
+                setiap harinya.
+
+                Jangan lupa untuk selalu jaga diri,
+                tetap banyak senyum,
+                dan jaga kepercayaan dari semua orang
+                yang menyayangimu yaa.
+
+            </p>
+
+
+        </div>
+
+
+
+
+        <div class="final-sign">
+
+
+            <strong>
+                Selamat ulang tahun, ayah.
+            </strong>
+
+
+            <br>
+
+
+            I love you, always. ♡
+
+
+            <br>
+
+
+            Atapuuu bayikkk. 🤍🤍🤍
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+
+<!-- =========================================
+     JAVASCRIPT
+========================================= -->
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
